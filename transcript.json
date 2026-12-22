@@ -1,0 +1,193 @@
+{
+  "videoId": "eIho2S0ZahI",
+  "source": "TED",
+  "title": "How to Speak So That People Want to Listen | Julian Treasure | TED",
+  "range": { "start": 13.0, "end": 182.3 },
+  "provenance": "YouTube transcript panel (English interface, video eIho2S0ZahI), retrieved 2026-12-22. Segment start times measured by seeking the official player to each transcript segment; each segment ends where the next begins. Segments 12 (0:1:29) and 13 (0:1:37) merged at the original cue boundary; trailing segment at 3:02 excluded as outside range.",
+  "segments": [
+    {
+      "id": 1,
+      "start": 13.96,
+      "end": 21.093,
+      "text": "The human voice: It's the instrument we all play. It's the most powerful sound in the world, probably.",
+      "zh": "人声：它是我们每个人都会演奏的乐器。它大概是世界上最有力量的声音。",
+      "keywords": ["human voice", "instrument", "most powerful sound", "world"]
+    },
+    {
+      "id": 2,
+      "start": 21.093,
+      "end": 29.346,
+      "text": "It's the only one that can start a war or say \"I love you.\" And yet many people have the experience that when they speak, people don't listen to them. And why is that?",
+      "zh": "它是唯一既能发动战争、又能说出“我爱你”的东西。然而很多人都有过这样的经历：自己一开口，别人却不愿听。这是为什么？",
+      "keywords": ["start a war", "I love you", "experience", "don't listen", "why"]
+    },
+    {
+      "id": 3,
+      "start": 29.346,
+      "end": 33.485,
+      "text": "How can we speak powerfully to make change in the world?",
+      "zh": "我们怎样才能有力量地说话，从而改变世界？",
+      "keywords": ["speak powerfully", "make change", "world"]
+    },
+    {
+      "id": 4,
+      "start": 33.485,
+      "end": 41.444,
+      "text": "What I'd like to suggest, there are a number of habits that we need to move away from. I've assembled for your pleasure here seven deadly sins of speaking.",
+      "zh": "我想说的是，有一些习惯我们必须摆脱。我在这里为大家总结了说话的七宗罪。",
+      "keywords": ["habits", "move away from", "seven deadly sins", "speaking"]
+    },
+    {
+      "id": 5,
+      "start": 41.444,
+      "end": 49.132,
+      "text": "I'm not pretending this is an exhaustive list, but these seven, I think, are pretty large habits that we can all fall into.",
+      "zh": "我并不假装这是一份详尽无遗的清单，但我认为这七个都是相当大的习惯，我们每个人都可能掉进去。",
+      "keywords": ["exhaustive list", "pretty large", "fall into"]
+    },
+    {
+      "id": 6,
+      "start": 49.132,
+      "end": 54.7,
+      "text": "First, gossip. Speaking ill of somebody who's not present.",
+      "zh": "第一，八卦。说不在场的人的坏话。",
+      "keywords": ["first", "gossip", "speaking ill", "not present"]
+    },
+    {
+      "id": 7,
+      "start": 54.7,
+      "end": 63.515,
+      "text": "Not a nice habit, and we know perfectly well the person gossiping, five minutes later, will be gossiping about us. Second, judging.",
+      "zh": "这不是好习惯。我们非常清楚，说别人闲话的人，五分钟后就会说我们的闲话。第二，评判。",
+      "keywords": ["not a nice habit", "gossiping about us", "second", "judging"]
+    },
+    {
+      "id": 8,
+      "start": 63.515,
+      "end": 72.029,
+      "text": "We know people who are like this in conversation, and it's very hard to listen to somebody if you know that you're being judged and found wanting at the same time.",
+      "zh": "我们都知道在交谈中有人是这样的人。如果你知道对方一边听一边评判你、觉得你不够好，那就很难听下去。",
+      "keywords": ["conversation", "hard to listen", "judged", "found wanting"]
+    },
+    {
+      "id": 9,
+      "start": 72.029,
+      "end": 75.759,
+      "text": "Third, negativity. You can fall into this.",
+      "zh": "第三，消极。你也可能陷入其中。",
+      "keywords": ["third", "negativity", "fall into"]
+    },
+    {
+      "id": 10,
+      "start": 75.759,
+      "end": 80.166,
+      "text": "My mother, in the last years of her life, became very negative, and it's hard to listen.",
+      "zh": "我母亲在她生命的最后几年变得非常消极，让人很难听下去。",
+      "keywords": ["mother", "last years", "negative", "hard to listen"]
+    },
+    {
+      "id": 11,
+      "start": 80.166,
+      "end": 89.635,
+      "text": "I remember one day, I said to her, \"It's October 1 today,\" and she said, \"I know, isn't it dreadful?\" (Laughter) It's hard to listen when somebody's that negative.",
+      "zh": "我记得有一天我对她说：“今天是10月1日。”她说：“我知道，是不是很糟糕？”（笑声）当一个人消极到这种程度，真的很难听进去。",
+      "keywords": ["remember", "October 1", "dreadful", "laughter", "that negative"]
+    },
+    {
+      "id": 12,
+      "start": 89.635,
+      "end": 98.977,
+      "text": "(Laughter) And another form of negativity, complaining. Well, this is the national art of the U.K. It's our national sport.",
+      "zh": "（笑声）消极的另一种形式是抱怨。嗯，这是英国的全民艺术。这是我们的全民运动。",
+      "keywords": ["another form", "negativity", "complaining", "national art", "national sport"]
+    },
+    {
+      "id": 13,
+      "start": 98.977,
+      "end": 108.292,
+      "text": "We complain about the weather, sport, about politics, about everything, but actually, complaining is viral misery. It's not spreading sunshine and lightness in the world.",
+      "zh": "我们抱怨天气、体育、政治、一切，但实际上，抱怨是一种会传染的痛苦——它并不会把阳光和轻松洒向世界。",
+      "keywords": ["complain", "weather", "politics", "viral misery", "sunshine"]
+    },
+    {
+      "id": 14,
+      "start": 108.292,
+      "end": 115.49,
+      "text": "Excuses. We've all met this guy. Maybe we've all been this guy. Some people have a blamethrower.",
+      "zh": "找借口。我们都见过这种人，也许我们都当过这种人。有些人就像一把甩锅机。",
+      "keywords": ["excuses", "met this guy", "been this guy", "blamethrower"]
+    },
+    {
+      "id": 15,
+      "start": 115.49,
+      "end": 122.982,
+      "text": "They just pass it on to everybody else and don't take responsibility for their actions, and again, hard to listen to somebody who is being like that.",
+      "zh": "他们只是把责任推给其他人，不为自己的行为负责。同样，也很难听这种人说话。",
+      "keywords": ["pass it on", "take responsibility", "actions", "hard to listen"]
+    },
+    {
+      "id": 16,
+      "start": 122.982,
+      "end": 130.638,
+      "text": "Penultimate, the sixth of the seven, embroidery, exaggeration. It demeans our language, actually, sometimes.",
+      "zh": "倒数第二个，七宗罪中的第六个：添油加醋，夸大其词。说实话，有时这会贬低我们的语言。",
+      "keywords": ["penultimate", "sixth", "embroidery", "exaggeration", "demeans"]
+    },
+    {
+      "id": 17,
+      "start": 130.638,
+      "end": 135.22,
+      "text": "For example, if I see something that really is awesome, what do I call it?",
+      "zh": "比如，如果我看到某样东西真的棒极了，我还能叫它什么呢？",
+      "keywords": ["for example", "really is awesome", "what do I call it"]
+    },
+    {
+      "id": 18,
+      "start": 135.22,
+      "end": 144.323,
+      "text": "(Laughter) And then, of course, this exaggeration becomes lying, and we don't want to listen to people we know are lying to us.",
+      "zh": "（笑声）然后，当然，这种夸大就变成了说谎；而我们不会想听那些明知在对自己说谎的人说话。",
+      "keywords": ["of course", "exaggeration", "lying", "don't want to listen"]
+    },
+    {
+      "id": 19,
+      "start": 144.323,
+      "end": 151.323,
+      "text": "And finally, dogmatism. The confusion of facts with opinions.",
+      "zh": "最后，教条主义。把事实和观点混为一谈。",
+      "keywords": ["finally", "dogmatism", "confusion", "facts", "opinions"]
+    },
+    {
+      "id": 20,
+      "start": 151.323,
+      "end": 158.454,
+      "text": "When those two things get conflated, you're listening into the wind. You know, somebody is bombarding you with their opinions as if they were true.",
+      "zh": "当这两样东西被混在一起，你就是在对风说话（白费工夫）。有人把自己的观点当成事实一样，向你狂轰滥炸。",
+      "keywords": ["conflated", "listening into the wind", "bombarding", "opinions", "as if"]
+    },
+    {
+      "id": 21,
+      "start": 158.454,
+      "end": 166.021,
+      "text": "It's difficult to listen to that. So here they are, seven deadly sins of speaking. These are things I think we need to avoid.",
+      "zh": "那真的很难听下去。以上就是说话的七宗罪，我认为这些都是我们需要避免的。",
+      "keywords": ["difficult to listen", "seven deadly sins", "avoid"]
+    },
+    {
+      "id": 22,
+      "start": 166.021,
+      "end": 170.458,
+      "text": "But is there a positive way to think about this? Yes, there is.",
+      "zh": "但是，有没有一种积极的看待方式呢？有的。",
+      "keywords": ["positive way", "think about", "yes"]
+    },
+    {
+      "id": 23,
+      "start": 170.458,
+      "end": 182.288,
+      "text": "I'd like to suggest that there are four really powerful cornerstones, foundations, that we can stand on if we want our speech to be powerful and to make change in the world.",
+      "zh": "我想提出四个真正有力的基石——根基；如果我们想让自己的言语有力量、能改变世界，就可以站在它们上面。",
+      "keywords": ["suggest", "four", "cornerstones", "foundations", "stand on", "powerful", "make change"]
+    }
+  ]
+}
